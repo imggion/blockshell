@@ -48,7 +48,40 @@ Only install trusted mods in this profile. Pairing grants access to your T3 chat
 
 ## Preview
 
-![Blockshell showing a sample remote chat in the Quartz theme](docs/assets/terminal.png)
+These screenshots use sample data. Select an image to see it at full size.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Place the Terminal</strong><br>
+      <a href="docs/assets/desk.png"><img src="docs/assets/desk.png" alt="A wooden desk with a computer, keyboard and mouse in a Minecraft world" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Right-click to chat</strong><br>
+      <a href="docs/assets/terminal.png"><img src="docs/assets/terminal.png" alt="A remote conversation with a code block and model selector" width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Choose a project</strong><br>
+      <a href="docs/assets/projects.png"><img src="docs/assets/projects.png" alt="The project picker with search, server filters and keyboard shortcuts" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>View images in chat</strong><br>
+      <a href="docs/assets/inline-image.png"><img src="docs/assets/inline-image.png" alt="A screenshot of the Terminal inside a message with an Open button" width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Browse pull requests</strong><br>
+      <a href="docs/assets/pull-requests.png"><img src="docs/assets/pull-requests.png" alt="Authored and other pull requests with additions and deletions" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Track usage</strong><br>
+      <a href="docs/assets/usage.png"><img src="docs/assets/usage.png" alt="Estimated daily API costs, token counts and a breakdown by model" width="100%"></a>
+    </td>
+  </tr>
+</table>
 
 ## Contributing
 
