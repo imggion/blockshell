@@ -18,7 +18,8 @@
 ## Contents
 
 - [Why Blockshell](#why-blockshell)
-- [Install](#install)
+- [Install with an Agent](#install-with-an-agent)
+- [Manual install](#install)
 - [Quick start](#quick-start)
 - [Preview](#preview)
 - [Contributing](#contributing)
@@ -29,6 +30,20 @@
 Keep playing while an agent works. Minecraft can notify you when a thread needs attention.
 Right-click the desk to read code, view screenshots, approve a request or queue a reply.
 Use **F7** to switch between local projects and paired T3 Connect servers.
+
+## Install with an Agent
+
+Copy this prompt into a coding agent with terminal access on your Mac, such as Codex or Claude Code.
+
+```text
+Install or update Blockshell on this Mac using the latest stable GitHub release.
+Fetch and follow the installation guide at
+https://raw.githubusercontent.com/imggion/blockshell/main/skills/install-blockshell/SKILL.md
+Use a dedicated Fabric profile, preserve my worlds and verify the installed files.
+Ask me before pairing T3 Code. Tell me which profile to launch when you're done.
+```
+
+[Read the installation skill](skills/install-blockshell/SKILL.md) · [Install manually](#install)
 
 ## Install
 
