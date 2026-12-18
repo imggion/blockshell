@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "t3craft",
+  "version": "${version}",
+  "name": "Blockshell",
+  "description": "A placeable workstation for T3 Code with native local and remote chat through T3 Connect.",
+  "icon": "assets/t3craft/icon.png",
+  "license": "MIT",
+  "authors": ["imggion"],
+  "contact": {
+    "sources": "https://github.com/imggion/blockshell",
+    "issues": "https://github.com/imggion/blockshell/issues"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.t3craft.T3Craft"],
+    "client": ["dev.t3craft.client.T3CraftClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "26.4.1",
+    "java": ">=25"
+  }
+}

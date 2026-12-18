@@ -1,0 +1,12 @@
+.gradle/
+build/
+run/
+.idea/
+*.iml
+.DS_Store
+*.log
+dist/
+*.session
+.env
+.env.*
+Connect/

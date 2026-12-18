@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "minecraft:glass",
+    "R": "minecraft:redstone",
+    "P": "#minecraft:planks",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    " G ",
+    "IRI",
+    "PPP"
+  ],
+  "result": {
+    "id": "t3craft:terminal"
+  }
+}

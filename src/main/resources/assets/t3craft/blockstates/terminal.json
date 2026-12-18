@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "t3craft:block/terminal",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "t3craft:block/terminal",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "t3craft:block/terminal",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "t3craft:block/terminal",
+      "y": 270
+    }
+  }
+}
