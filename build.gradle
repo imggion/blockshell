@@ -28,7 +28,7 @@ dependencies {
 }
 java { toolchain.languageVersion = JavaLanguageVersion.of(25) }
 processResources {
-    from('LICENSE')
+    from('LICENSE', 'THIRD_PARTY_NOTICES.md')
     inputs.property 'version', project.version
     filesMatching('fabric.mod.json') { expand(version: project.version) }
 }

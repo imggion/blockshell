@@ -23,6 +23,7 @@
 - [Quick start](#quick-start)
 - [Preview](#preview)
 - [Contributing](#contributing)
+- [Acknowledgments](#acknowledgments)
 - [License](#license)
 
 ## Why Blockshell
@@ -109,6 +110,18 @@ Use JDK 25. The client test runs in a temporary world with sample conversations.
 
 The JAR is in `build/libs/`. Bug reports and pull requests are welcome.
 
+## Acknowledgments
+
+Blockshell is an independent, community-built Minecraft mod that brings [T3 Code](https://github.com/pingdotgg/t3code) into the game through a native interface.
+
+Some interaction patterns, visual conventions and protocol implementations are inspired by or adapted from T3 Code, which is distributed under the [MIT License](https://github.com/pingdotgg/t3code/blob/main/LICENSE).
+
+Special thanks to the T3 Code team and contributors for building the tools that made Blockshell possible.
+
+Blockshell is not affiliated with, endorsed by, or sponsored by T3 Tools Inc., Mojang Studios, Microsoft, OpenAI or Anthropic.
+
 ## License
 
-[MIT](LICENSE) © 2026 imggion. Bundled libraries and fonts retain their [own licenses](src/main/resources).
+[MIT](LICENSE) © 2026 imggion.
+
+Third-party components retain their respective licenses. See [Third-party notices](THIRD_PARTY_NOTICES.md).
