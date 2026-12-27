@@ -1,3 +1,4 @@
 {
-  "block.t3craft.terminal": "Terminal"
+  "block.t3craft.terminal": "Terminal",
+  "command.t3craft.spectator": "The Terminal is unavailable in spectator mode."
 }

@@ -29,7 +29,7 @@
 ## Why Blockshell
 
 Keep playing while an agent works. Minecraft can notify you when a thread needs attention.
-Right-click the desk to read code, view screenshots, approve a request or queue a reply.
+Type `/t3code` anywhere or right-click the desk to read code, view screenshots, approve a request or queue a reply.
 Use **F7** to switch between local projects and paired T3 Connect servers.
 
 ## Install with an Agent
@@ -58,9 +58,19 @@ Only install trusted mods in this profile. Pairing grants access to your T3 chat
 
 ## Quick start
 
-1. Open a Creative world, find **Terminal** in the inventory and place it.
-2. Right-click the desk and select a thread, or click **+** to choose a project.
+1. Join a world and type **`/t3code`** to open the Terminal from anywhere. No crafting, cheats or operator permissions are required; spectator mode is excluded.
+2. Select a thread, or click **+** to choose a project.
 3. Pick a model and press **Enter** to send. **Shift+Enter** adds a line. **Esc** returns to the game.
+
+You can also place a **Terminal** block and right-click the desk. Find it in the Creative inventory or craft it in Survival:
+
+```text
+    Glass
+Iron Redstone Iron
+Plank Plank Plank
+```
+
+The block and `/t3code` share your T3 session. Neither pauses the game.
 
 ## Preview
 

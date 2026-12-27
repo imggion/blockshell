@@ -36,7 +36,7 @@ final class TerminalScreen extends Screen {
     private int zoom=1;
     record Entry(FormattedCharSequence text,int color,Runnable click) {}
     private record Place(String page,String target,int offset) {}
-    private final BlockPos block;
+    private final BlockPos block; // Null when opened with /t3code.
     final Workspace ws;
     final NativeMedia media;
     final Panels panels;
@@ -299,6 +299,7 @@ final class TerminalScreen extends Screen {
         super.extractRenderState(g);
     }
 
+    TerminalScreen() { this(null); }
     TerminalScreen(BlockPos block) { this(block,T3Session.current()); }
     TerminalScreen(BlockPos block, Workspace workspace) {
         super(Component.literal("Terminal"));
@@ -377,8 +378,9 @@ final class TerminalScreen extends Screen {
         else if (!input.isVisible()) setFocused(null);
     }
     @Override public void tick() {
-        if (minecraft.level==null || minecraft.player==null || !minecraft.level.getBlockState(block).is(T3Craft.TERMINAL)
-                || minecraft.player.distanceToSqr(net.minecraft.world.phys.Vec3.atCenterOf(block))>64) {
+        if (minecraft.level==null || minecraft.player==null || block!=null
+                && (!minecraft.level.getBlockState(block).is(T3Craft.TERMINAL)
+                || minecraft.player.distanceToSqr(net.minecraft.world.phys.Vec3.atCenterOf(block))>64)) {
             onClose(); return;
         }
         if(page.equals(PICKER) || projectsView || dashboard instanceof RemoteProject) ws.refreshCatalog(false);
