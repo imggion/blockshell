@@ -37,7 +37,7 @@ if not entry or entry.get("name")=="T3Craft 26.4.1":
         raise SystemExit("The launcher updated the profiles. Quit the launcher and try again.")
     os.replace(t.name,profile)
 (dest/'mods').mkdir(parents=True,exist_ok=True)
-jar = Path('dist/blockshell-0.8.2.jar')
+jar = Path('dist/blockshell-0.8.3.jar')
 if not any(any((dest/'mods').glob(pattern)) for pattern in ('blockshell-*.jar','t3craft-*.jar')):
     if not jar.exists():
         jar = Path('build/libs')/jar.name

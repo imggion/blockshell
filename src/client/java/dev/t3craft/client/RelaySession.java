@@ -151,6 +151,6 @@ final class RelaySession {
         String ticket=required(result,"ticket");
         String proof=device.proof("GET",origin+"/ws",ticket);
         return URI.create("wss"+origin.substring(5)+"/ws?orchestrationProtocol=2&wsTicket="+URLEncoder.encode(ticket,UTF_8)
-                +"&dpop="+proof+"&clientDeviceType=desktop&clientOs=macOS&clientAppVersion=0.8.2");
+                +"&dpop="+proof+"&clientDeviceType=desktop&clientOs=macOS&clientAppVersion=0.8.3");
     }
 }
