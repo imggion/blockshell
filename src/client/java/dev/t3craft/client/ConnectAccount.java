@@ -37,7 +37,7 @@ final class ConnectAccount {
     private static String random() {var bytes=new byte[32];new SecureRandom().nextBytes(bytes);return base64(bytes);}
     static HttpRequest.Builder request(String url) {
         return HttpRequest.newBuilder(URI.create(url)).timeout(Duration.ofSeconds(18))
-                .header("Accept","application/json").header("User-Agent","Blockshell/0.8.2");
+                .header("Accept","application/json").header("User-Agent","Blockshell/0.8.3");
     }
     static HttpRequest.Builder form(String url,String... pairs) {
         var payload=new StringJoiner("&");

@@ -23,7 +23,7 @@ try:
         text=True,stderr=subprocess.STDOUT,timeout=15)
     credential=re.search(r"Token: (\S+)",token)[1]
     connection.request("POST","/api/auth/browser-session",json.dumps({"credential":credential}),
-                       {"Content-Type":"application/json","User-Agent":"Blockshell/0.8.2"})
+                       {"Content-Type":"application/json","User-Agent":"Blockshell/0.8.3"})
     response=connection.getresponse()
     cookie=response.getheader("set-cookie").split(";")[0]
     state=json.load(response)
